@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Digital Content Creator</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0f172a;
+      color: #e5e7eb;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #93c5fd;
+      margin-bottom: 20px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #1e293b;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #a5b4fc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #020617;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Digital Content Creator • Designer • Editor</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I create digital content that is engaging, clean, and modern.
+      I work on videos, graphics, social media content, and creative projects.
+    </p>
+  </section>
+
+  <section>
+    <h2>What I Create</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>🎥 Video Content</h3>
+        <p>Short-form videos, edits, transitions, and storytelling.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Graphic Design</h3>
+        <p>Logos, thumbnails, banners, and social media visuals.</p>
+      </div>
+      <div class="card">
+        <h3>📱 Social Media</h3>
+        <p>Content optimized for TikTok, Instagram, and YouTube.</p>
+      </div>
+      <div class="card">
+        <h3>💻 Web & Digital</h3>
+        <p>Simple websites, layouts, and digital branding.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:youremail@example.com">youremail@example.com</a><br />
+      Instagram / TikTok / YouTube: <a href="#">@yourusername</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Your Name — Digital Content Creator
+  </footer>
+
+</body>
+</html>
